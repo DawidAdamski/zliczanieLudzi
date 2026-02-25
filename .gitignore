@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# ML model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# NiceGUI
+.nicegui/
+
+# Logs & output
+*.log
+runs/
+output/
+results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

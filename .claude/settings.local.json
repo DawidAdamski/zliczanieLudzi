@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(C:/Users/Dawid/Coding/zliczanieLudzi/.venv/Scripts/python.exe:*)",
+      "Bash(uv pip install:*)"
+    ]
+  }
+}
